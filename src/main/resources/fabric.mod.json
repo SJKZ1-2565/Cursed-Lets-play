@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "sjkz1_cursed_lets_play",
+  "version": "${version}",
+  "name": "SJKZ1 Cursed Let's play",
+  "description": "A mod that I used in my let's play",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/sjkz1_cursed_lets_play/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.sjkz1.sjkz1_cursed_lets_play.client.CursedLetsPlayDataGenerator"
+    ],
+    "client": [
+      "com.sjkz1.sjkz1_cursed_lets_play.client.CursedLetsPlayClient"
+    ],
+    "main": [
+      "com.sjkz1.sjkz1_cursed_lets_play.CursedLetsPlay"
+    ]
+  },
+  "mixins": [
+    "sjkz1_cursed_lets_play.mixins.json",
+    {
+      "config": "sjkz1_cursed_lets_play.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
